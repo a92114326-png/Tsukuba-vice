@@ -1,0 +1,8 @@
+{
+  "name": "TSUKUBA VICE - つくば市オープンワールド・クライムアクション",
+  "description": "茨城県つくば市の実在3D都市データを使ったデュアル主人公オープンワールド・クライムアクションゲーム。",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
